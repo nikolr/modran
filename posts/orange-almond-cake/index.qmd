@@ -1,0 +1,13 @@
+---
+title: "[Orange] almond cake"
+author: "N&N"
+date: "2026-12-13"
+categories: [recipes]
+---
+
+This is the first post in a Quarto blog. Welcome!
+
+![](thumbnail.png)
+
+We followed this recipe: <https://pullahiiri.com/meheva-appelsiini-mantelikakku/>
+
